@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Equipment - Bean Boutique</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="brand"><img src="assets/img/joao-marcelo-martins-pDC7vQrW-EM-unsplash.jpg" alt="logo">
+        <h1>Bean Boutique</h1>
+      </div>
+      <button class="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation"><span
+          class="hamburger" aria-hidden="true"></span></button>
+      <nav id="main-nav" class="navlinks"><a href="index.html">Home</a><a href="products.html">Coffees</a><a
+          href="equipment.html">Equipment</a><a href="events.html">Events</a><a href="offers.html">Offers</a><a
+          href="cart.html">Cart (<span id="cart-count">0</span>)</a></nav>
+    </div>
+  </header>
+  <main class="container">
+    <section>
+      <h3>Brewing Equipment</h3>
+      <p class="muted">Curated gear to help you brew better coffee at home.</p>
+      <div class="grid">
+        <article class="card"><img src="assets/img/patrick-langwallner-Kt1Mk1BrqdU-unsplash.jpg" alt="">
+          <h4>French Press</h4>
+          <p class="muted">Classic immersion brewer. 1L capacity.</p>
+          <p class="price">$25</p>
+          <p><button data-add="e1" data-title="French Press" data-price="25" data-type="Equipment">Add to cart</button>
+          </p>
+        </article>
+        <article class="card"><img src="assets/img/patrick-tomasso-GXXYkSwndP4-unsplash.jpg" alt="">
+          <h4>Pour Over Kit</h4>
+          <p class="muted">V60 dripper with filters and server.</p>
+          <p class="price">$38</p>
+          <p><button data-add="e2" data-title="Pour Over Kit" data-price="38" data-type="Equipment">Add to cart</button>
+          </p>
+        </article>
+        <article class="card"><img src="assets/img/jonas-jacobsson-RFHFV7lVQBY-unsplash.jpg" alt="">
+          <h4>Hand Grinder</h4>
+          <p class="muted">Adjustable grind for all methods.</p>
+          <p class="price">$45</p>
+          <p><button data-add="e3" data-title="Hand Grinder" data-price="45" data-type="Equipment">Add to cart</button>
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <p class="muted">Bean Boutique • &copy; 2025</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>

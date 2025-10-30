@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Offers - Bean Boutique</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="brand"><img src="assets/img/joao-marcelo-martins-pDC7vQrW-EM-unsplash.jpg" alt="logo">
+        <h1>Bean Boutique</h1>
+      </div>
+      <button class="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation"><span
+          class="hamburger" aria-hidden="true"></span></button>
+      <nav id="main-nav" class="navlinks"><a href="index.html">Home</a><a href="products.html">Coffees</a><a
+          href="equipment.html">Equipment</a><a href="events.html">Events</a><a href="offers.html">Offers</a><a
+          href="cart.html">Cart (<span id="cart-count">0</span>)</a></nav>
+    </div>
+  </header>
+  <main class="container">
+    <section>
+      <h3>Special Offers & Subscriptions</h3>
+      <p class="muted">Save with our subscription plans. Cancel anytime.</p>
+      <div class="grid">
+        <article class="card">
+          <h4>Monthly Sampler</h4>
+          <p class="muted">3 x 250g bags, curated each month.</p>
+          <p class="price">$24 / month</p>
+          <p><button data-sub="sampler">Subscribe</button></p>
+        </article>
+        <article class="card">
+          <h4>Weekly Espresso</h4>
+          <p class="muted">2 x 250g bags every 2 weeks.</p>
+          <p class="price">$18 / delivery</p>
+          <p><button data-sub="espresso">Subscribe</button></p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <p class="muted">Bean Boutique • &copy; 2025</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
